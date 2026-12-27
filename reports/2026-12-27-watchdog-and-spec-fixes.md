@@ -48,3 +48,17 @@ For the record, the operator was given these to post manually on 2026-08-03:
 Read this report plus 2026-12-27-lost-meta-access-investigation.md (other branch). Nothing
 works until the token is reconnected; do not promise live actions. If the operator has
 reconnected, run verification per open item 3 before anything else.
+
+## Addendum (later the same day)
+- Operator reports CommentGuard was reconnected on 2026-12-27. No confirmation email from
+  support@commentguard.io exists (only the Oct 28 lost-access email in 90 days); the daily digest
+  will keep reporting ~3,630 waiting comments because reconnection does not process old ones.
+- Operator reports Slack warnings that it is "not connected": none were found by search in any
+  channel or DM after Dec 20, and the watchdog had not run yet (first run Dec 28 06:39 ET,
+  still without connectors). Source of those warnings is unidentified; ask the operator.
+- Watchdog prompt updated: no alert for a large-but-stable backlog; alert on new lost-access
+  email, missing digests >48h, or backlog growth (>60/day or >120 over 4 days).
+- Operator asked for negative comments on FB and IG to be handled. NOT possible from this
+  session: no browser, no Remote Control folder attached, and CommentGuard has no public API
+  (help.commentguard.io/article/97). Requires a desktop session (Chrome extension or Playwright)
+  or Remote Control with a browser.
