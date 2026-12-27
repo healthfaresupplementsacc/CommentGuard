@@ -38,7 +38,7 @@ The public reply arrives first and feels like the page answering. The DM arrives
 - Send with a delay: **ON, FIXED**, minutes per the timing section above
 - Apply automation to: **ON, Both** (posts and ads)
 - Auto-archive: **OFF** everywhere
-- Every automation gets exactly **3 variations** (use "+ Add variation"; type our texts, do not use Rewrite)
+- Every automation gets exactly **3 variations** (use "+ Add variation"; type our texts, do not use Rewrite). Exception: Automation 3A has **4 variations** (a fourth was operator-approved 2026-08-03).
 - Keywords: type each, press Enter after each
 - Naming: version A = `[intent] (comentario)`, version B = `[intent] (DM)`
 - Build order: Automation 1, then pairs 2 through 11, catch-all pair 12 LAST.
@@ -54,7 +54,7 @@ Create a temporary automation, keyword `zzqx`, Reply action, one variation `test
 # AUTOMATION 1 (no pair)
 - Name: `Archive - negativos y spam`
 - Trigger: Comment contains certain keywords
-- Keywords: `estafa`, `scam`, `fake`, `mentira`, `mentiras`, `fraude`, `falso`, `no sirve`, `veneno`, `matando`, `ridículos`, `ridiculos`, `bot`, `puta`, `pinga`
+- Keywords: `estafa`, `scam`, `fake`, `mentira`, `mentiras`, `fraude`, `falso`, `no sirve`, `veneno`, `matando`, `ridículos`, `ridiculos`, `bot`, `puta`, `pinga`, `no recomiendo`, `no lo recomiendo`, `no la recomiendo`, `no los recomiendo`
 - Action: **Archive**. No reply text. Mention OFF, delay OFF.
 
 # AUTOMATION 2: Medicamentos y tipo de producto
@@ -70,11 +70,12 @@ Create a temporary automation, keyword `zzqx`, Reply action, one variation `test
 3. `¡Hola! Gracias por contactar a HealthFare 🙌 Nos gustaría contarte más sobre cómo ayudarte a sentirte mejor, siempre con el respaldo de nuestros doctores. ¿Qué te gustaría trabajar: pérdida de peso, masa muscular, piel, bienestar o anti-edad?`
 
 # AUTOMATION 3: Preguntas médicas
-- Keywords (both): `efectos`, `secundarios`, `diabetes`, `diabetica`, `diabética`, `tiroides`, `thyroid`, `ipotiroidismo`, `hipotiroidismo`, `embarazo`, `embarazada`, `lactancia`, `contraindicaciones`, `contradicciones`, `candidata`, `candidato`, `presión alta`, `presion alta`, `reaccion`, `reacción`, `rebote`, `anticoagulante`, `anticuabulante`, `aspirina`, `cáncer`, `cancer`, `daño`, `consecuencias`, `edades`, `apetito`, `metabolismo`, `cabello`
+- Keywords (both): `efecto`, `efectos`, `secundarios`, `diabetes`, `diabetica`, `diabética`, `tiroides`, `thyroid`, `ipotiroidismo`, `hipotiroidismo`, `embarazo`, `embarazada`, `lactancia`, `contraindicaciones`, `contradicciones`, `candidata`, `candidato`, `presión alta`, `presion alta`, `reaccion`, `reacción`, `rebote`, `anticoagulante`, `anticuabulante`, `aspirina`, `cáncer`, `cancer`, `daño`, `consecuencias`, `edades`, `apetito`, `metabolismo`, `cabello`
 ### 3A `Preguntas médicas (comentario)`, checkbox OFF, mention ON, fixed 3 min
 1. `¡Muy buena pregunta! Justo para eso es la evaluación con nuestros doctores, ahí revisan tu caso y te responden todo. Te escribimos por DM 🙌`
 2. `¡Hola! Eso lo revisa nuestro equipo médico en tu evaluación, cada caso es diferente. Te enviamos un mensaje con los detalles.`
 3. `Todo pasa por nuestros doctores antes de empezar, y esa es exactamente la clase de pregunta que responden contigo. Revisa tus mensajes 💬`
+4. `¡Nos encanta la pregunta! Miles de pacientes confían en nosotros, y nuestros doctores y especialistas te acompañan durante todo el proceso. Tu plan se diseña según tus objetivos, y en la evaluación gratis te explican todo. Te escribimos por DM 🙌` (added 2026-08-03, operator-approved; states facts and goal-based planning, no effect claims)
 ### 3B `Preguntas médicas (DM)`, checkbox ON, mention OFF, fixed 4 min
 1. `¡Hola! Gracias por contactar a HealthFare 🙌 Nos encantaría darte más información para ayudarte a mejorar tu bienestar. Ese tipo de dudas las revisa nuestro equipo médico en tu evaluación, porque cada caso es diferente. Para orientarte mejor, ¿qué te interesa más: pérdida de peso, masa muscular, piel, bienestar o anti-edad?`
 2. `¡Hola! Gracias por escribir a HealthFare. Con gusto te damos más información para cuidar tu salud, y esas preguntas las responde nuestro equipo médico en la consulta, pensada para tu caso. ¿Tu objetivo va más por pérdida de peso, masa muscular, piel, bienestar o anti-edad?`
@@ -92,7 +93,7 @@ Create a temporary automation, keyword `zzqx`, Reply action, one variation `test
 3. `¡Hola! Gracias por contactar a HealthFare 🙌 Queremos ayudarte a sentirte mejor y explicarte cómo funciona todo, incluidos los pagos, en una consulta gratis. ¿Qué te gustaría trabajar: pérdida de peso, masa muscular, piel, bienestar o anti-edad?`
 
 # AUTOMATION 5: Precio
-- Keywords (both): `precio`, `precios`, `presio`, `presios`, `prección`, `cuanto`, `cuánto`, `cuesta`, `cuestan`, `costo`, `valor`, `vale`, `cost`, `price`, `caro`, `gratis`
+- Keywords (both): `precio`, `precios`, `presio`, `presios`, `prección`, `cuanto`, `cuánto`, `cuesta`, `cuestan`, `costo`, `valor`, `vale`, `cost`, `price`, `caro`, `gratis`, `dólares`, `dolares`, `dollars`
 ### 5A `Precio (comentario)`, checkbox OFF, mention ON, fixed 3 min
 1. `¡Hola! El costo depende del plan que se adapte a ti. Por eso la primera cita con un especialista es gratis, ahí te explican todo sin compromiso. Revisa tus DMs 💬`
 2. `¡Con gusto! Cada plan es personalizado, así que el precio varía. Te escribimos por mensaje con los detalles 🙌`
